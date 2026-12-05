@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yimin Wang | Economics, West Virginia University</title>
+<meta name="description" content="Yimin Wang, PhD candidate in Economics at West Virginia University. Research in healthcare, industrial organization, and labor economics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c1d1f;
+    --muted: #5f6368;
+    --faint: #8a8d91;
+    --rule: #e3e1dc;
+    --paper: #fbfaf7;
+    --accent: #0b4f8a;
+    --accent-soft: #e8eff6;
+    --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 72px 28px 56px; }
+
+  /* Header */
+  header.intro {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 36px;
+    align-items: center;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .photo {
+    width: 150px; height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--accent-soft);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--serif); font-size: 52px; color: var(--accent);
+  }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  h1 {
+    font-weight: 500;
+    font-size: 46px;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0 0 6px;
+  }
+  .role {
+    font-family: var(--sans);
+    font-size: 15px;
+    color: var(--muted);
+    margin: 0 0 18px;
+    line-height: 1.5;
+  }
+  .links {
+    display: flex; flex-wrap: wrap; gap: 8px 20px;
+    font-family: var(--sans); font-size: 14px; font-weight: 500;
+    margin: 0; padding: 0; list-style: none;
+  }
+
+  .bio { margin: 36px 0 0; font-size: 20px; }
+  .fields {
+    font-family: var(--sans); font-size: 13px; color: var(--muted);
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; padding: 0; list-style: none;
+  }
+  .fields li {
+    border: 1px solid var(--rule); border-radius: 999px; padding: 3px 12px; background: #fff;
+  }
+
+  /* Sections */
+  section { margin-top: 56px; }
+  h2 {
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--faint);
+    margin: 0 0 22px;
+  }
+  .paper { margin: 0 0 26px; }
+  .paper:last-child { margin-bottom: 0; }
+  .paper-title {
+    font-size: 21px; font-weight: 500; line-height: 1.35; margin: 0;
+  }
+  .paper-title a { color: var(--ink); }
+  .paper-title a:hover { color: var(--accent); text-decoration: none; }
+  .meta {
+    font-family: var(--sans); font-size: 14.5px; color: var(--muted);
+    margin: 4px 0 0; line-height: 1.55;
+  }
+  .meta em { font-style: italic; font-family: var(--serif); font-size: 16.5px; color: var(--ink); }
+  .status {
+    display: inline-block;
+    font-family: var(--sans); font-size: 12px; font-weight: 600;
+    color: var(--accent); background: var(--accent-soft);
+    padding: 1px 9px; border-radius: 4px; margin-right: 6px;
+    vertical-align: 1px;
+  }
+  .tags { margin-top: 6px; font-family: var(--sans); font-size: 13px; font-weight: 500; }
+  .tags a { margin-right: 14px; }
+  .tags a::before { content: "↗ "; color: var(--faint); }
+
+  .abstract { margin-top: 8px; }
+  .abstract summary {
+    font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--accent);
+    cursor: pointer; list-style: none; display: inline-block;
+  }
+  .abstract summary::-webkit-details-marker { display: none; }
+  .abstract summary::before { content: "+ "; color: var(--faint); }
+  .abstract[open] summary::before { content: "− "; }
+  .abstract p {
+    font-size: 16.5px; line-height: 1.6; color: #3a3c40;
+    margin: 10px 0 0; padding-left: 14px; border-left: 2px solid var(--rule);
+  }
+
+  .pubs { list-style: none; margin: 0; padding: 0; }
+  .pubs li {
+    font-size: 16.5px; line-height: 1.55; color: var(--ink);
+    padding-left: 18px; text-indent: -18px; margin-bottom: 12px;
+  }
+  .pubs a { font-family: var(--sans); font-size: 13.5px; white-space: nowrap; }
+
+  footer {
+    margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--rule);
+    font-family: var(--sans); font-size: 13px; color: var(--faint);
+  }
+
+  @media (max-width: 600px) {
+    body { font-size: 18px; }
+    .wrap { padding-top: 48px; }
+    header.intro { grid-template-columns: 1fr; gap: 22px; text-align: left; }
+    .photo { width: 112px; height: 112px; font-size: 40px; }
+    h1 { font-size: 38px; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="intro">
+    <div class="photo">
+      <img src="/images/bcb703c8-d7b2-4895-8bd1-ad8dac0418a3.png" alt="Photo of Yimin Wang"
+           onerror="this.remove(); this.parentNode && (this.parentNode.textContent='YW');">
+    </div>
+    <div>
+      <h1>Yimin Wang</h1>
+      <p class="role">PhD Candidate in Economics<br>West Virginia University · Morgantown, WV</p>
+      <ul class="links">
+        <li><a href="mailto:yw00030@mix.wvu.edu">Email</a></li>
+        <!-- <li><a href="/assets/cv/Yimin_Wang_CV.pdf">CV</a></li> -->
+        <li><a href="https://scholar.google.com/citations?user=06Tk3WMAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <li><a href="https://github.com/yiminwangecon">GitHub</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <p class="bio">
+    I'm a PhD candidate in Economics at West Virginia University. My research focuses on
+    healthcare, IO, and labor.
+  </p>
+
+  <section id="working-papers">
+    <h2>Working Papers</h2>
+
+    <div class="paper">
+      <p class="paper-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7233318">Adverse Labor Market Shocks and Entrepreneurship</a></p>
+      <div class="tags">
+        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7233318">SSRN</a>
+      </div>
+      <details class="abstract">
+        <summary>Abstract</summary>
+        <p>This study examines the effects of labor market shocks caused by recessions on entrepreneurship.
+        Exploiting variation in the severity of recessions across commuting zones, I find that severe labor
+        market shocks reduced employer establishment entry. A one percentage point increase in the commuting
+        zone unemployment rate during the Great Recession reduced the 2015 employer establishment entry rate
+        by 0.078 percentage point. Additionally, I find that the severe labor market shock reduced the job
+        creation rate and increased the job destruction rate. The negative impact on the employer establishment
+        entry rate is observed for every recession since 1980. Turning to other business dynamics, I find that
+        the severe labor market shock similarly reduced business applications, while it had little impact on
+        the net non-employer establishment entry rate or innovation.</p>
+      </details>
+    </div>
+
+    <div class="paper">
+      <p class="paper-title">Household Disruptions and Women's Health</p>
+      <p class="meta">with Daniel Grossman</p>
+      <details class="abstract">
+        <summary>Abstract</summary>
+        <p>The COVID-19 pandemic caused drastic changes in people's household roles, time use, social behaviors,
+        and ultimately health. Using data from the Behavioral Risk Factor Surveillance System and the American
+        Time Use Survey, we examine how a shock to these factors affected self-reported general, physical, and
+        mental health separately for men and women. We find that self-reported general health and physical
+        health improved for men and women during COVID. However, relative to men, women's general health and
+        mental health worsened. We investigate four potential mechanisms behind the differential change in
+        women's health: (1) elevated childcare burdens, (2) the rise of telework, (3) greater social isolation,
+        and (4) worsened health behaviors. We find evidence consistent with each. These findings speak to
+        intrahousehold bargaining and to how social changes can affect gender disparities in health.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="in-progress">
+    <h2>Works in Progress</h2>
+
+    <div class="paper">
+      <p class="paper-title">Big Med: How Do Hospital Systems Shape Physician Practice Styles?</p>
+    </div>
+
+    <div class="paper">
+      <p class="paper-title">Medicaid Dental Expansions: Effects on Dental Care Utilization and Provider Supply</p>
+      <p class="meta">with Daniel Grossman, Kole Reddig, and Palak Suri</p>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <ul class="pubs">
+      <li>
+        Vaccination and Economic Recovery.
+        <em>Journal of Regional Science</em> (2026).
+        <a href="https://doi.org/10.1111/jors.70104">doi:10.1111/jors.70104</a>
+      </li>
+      <li>
+        Effects of the Minneapolis 2040 Plan on House Prices (with Alexander Marsella and Vitor Melo).
+        <em>Journal of Regional Science</em> (2026).
+        <a href="https://doi.org/10.1111/jors.70082">doi:10.1111/jors.70082</a>
+      </li>
+      <li>
+        Links between COVID-19 Lockdowns and Drug Overdose Deaths: Evidence from Panel Data.
+        <em>Economics and Human Biology</em> 58 (2025).
+        <a href="https://doi.org/10.1016/j.ehb.2025.101510">doi:10.1016/j.ehb.2025.101510</a>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    Yimin Wang · Department of Economics, West Virginia University
+  </footer>
+
+</main>
+</body>
+</html>
